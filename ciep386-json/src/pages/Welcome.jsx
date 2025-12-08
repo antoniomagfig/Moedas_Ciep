@@ -242,6 +242,10 @@ export default function Welcome() {
                   <div className="grid grid-cols-2 gap-3 p-4 bg-blue-50 rounded-xl border-2 border-blue-100">
                     {AVAILABLE_CLASSES.map((className) => (
                       <div
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleTeachingClass(className);
+                        }}
                         key={className}
                         className="flex items-center space-x-2"
                       >
